@@ -2,7 +2,7 @@
   "enabled": true,
   "id": "newyear2027",
   "title": "Новогодняя ёлка",
-  "start": "",
-  "end": "",
+  "start": "2026.12.05",
+  "end": "2027.01.01",
   "test_users": []
 }
